@@ -103,6 +103,18 @@ Personal portfolio web application built with React, TypeScript and Vite, with E
 
 ---
 
+## Cyber Security Projects
+
+Beginner-friendly, educational Blue Team / SOC projects built with Python and fictional sample data. These are learning projects, not production-grade security tools.
+
+- [Python Log Analyzer](https://github.com/hasnaincyber/python-log-analyzer) — Analyses sample authentication logs, detects failed-login patterns and generates a security report.
+- [File Integrity Monitor](https://github.com/hasnaincyber/file-integrity-monitor) — SHA-256 file integrity monitoring on a safe test directory.
+- [SOC Security Incident Report](https://github.com/hasnaincyber/soc-incident-report) — Fictional SOC investigation case study with timeline, findings, severity and recommendations.
+- [Network Security Analyzer](https://github.com/hasnaincyber/network-security-analyzer) — Offline sample network data analysis with protocol explanations and suspicious-pattern findings.
+- [Password Strength Checker](https://github.com/hasnaincyber/password-strength-checker) — Local-only password strength assessment with recommendations; never stores or transmits passwords.
+
+---
+
 ## GitHub Statistics
 
 <div align="center">
