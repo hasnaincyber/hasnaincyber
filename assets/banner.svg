@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="Syed Muhammad Hasnain Raza Taqvi — Cyber Security, Blue Team and SOC">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1220"/>
+      <stop offset="55%" stop-color="#0f2a3d"/>
+      <stop offset="100%" stop-color="#06281f"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#22d3ee"/>
+      <stop offset="100%" stop-color="#34d399"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="360" fill="url(#bg)"/>
+  <g fill="none" stroke="#164e63" stroke-width="1" opacity="0.55">
+    <path d="M0 290 L220 210 L430 260 L650 170 L880 230 L1200 130"/>
+    <path d="M0 330 L260 260 L520 310 L790 220 L1200 280"/>
+    <circle cx="220" cy="210" r="5" fill="#22d3ee" stroke="none"/>
+    <circle cx="650" cy="170" r="5" fill="#34d399" stroke="none"/>
+    <circle cx="880" cy="230" r="5" fill="#22d3ee" stroke="none"/>
+  </g>
+  <g transform="translate(72,58)">
+    <path d="M42 0 L84 16 V46 C84 76 66 96 42 108 C18 96 0 76 0 46 V16 Z" fill="none" stroke="url(#accent)" stroke-width="5"/>
+    <path d="M28 52 L39 63 L58 38" fill="none" stroke="#e2e8f0" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <text x="190" y="112" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="44" font-weight="700" fill="#f8fafc">Syed Muhammad Hasnain Raza Taqvi</text>
+  <text x="192" y="158" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="27" font-weight="600" fill="#67e8f9">Cyber Security Student  •  Blue Team  •  SOC Analyst (in training)</text>
+  <text x="192" y="202" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="21" fill="#cbd5e1">Defensive security, secure web development, and building in public.</text>
+  <text x="192" y="240" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="19" fill="#94a3b8">Dawood University of Engineering &amp; Technology  •  Karachi, Pakistan</text>
+  <rect x="192" y="272" width="330" height="6" rx="3" fill="url(#accent)"/>
+</svg>
