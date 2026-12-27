@@ -1,30 +1,28 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="Syed Muhammad Hasnain Raza Taqvi — Cyber Security, Blue Team and SOC">
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#0b1220"/>
-      <stop offset="55%" stop-color="#0f2a3d"/>
-      <stop offset="100%" stop-color="#06281f"/>
-    </linearGradient>
-    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#22d3ee"/>
-      <stop offset="100%" stop-color="#34d399"/>
-    </linearGradient>
-  </defs>
-  <rect width="1200" height="360" fill="url(#bg)"/>
-  <g fill="none" stroke="#164e63" stroke-width="1" opacity="0.55">
-    <path d="M0 290 L220 210 L430 260 L650 170 L880 230 L1200 130"/>
-    <path d="M0 330 L260 260 L520 310 L790 220 L1200 280"/>
-    <circle cx="220" cy="210" r="5" fill="#22d3ee" stroke="none"/>
-    <circle cx="650" cy="170" r="5" fill="#34d399" stroke="none"/>
-    <circle cx="880" cy="230" r="5" fill="#22d3ee" stroke="none"/>
-  </g>
-  <g transform="translate(72,58)">
-    <path d="M42 0 L84 16 V46 C84 76 66 96 42 108 C18 96 0 76 0 46 V16 Z" fill="none" stroke="url(#accent)" stroke-width="5"/>
-    <path d="M28 52 L39 63 L58 38" fill="none" stroke="#e2e8f0" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
-  </g>
-  <text x="190" y="112" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="44" font-weight="700" fill="#f8fafc">Syed Muhammad Hasnain Raza Taqvi</text>
-  <text x="192" y="158" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="27" font-weight="600" fill="#67e8f9">Cyber Security Student  •  Blue Team  •  SOC Analyst (in training)</text>
-  <text x="192" y="202" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="21" fill="#cbd5e1">Defensive security, secure web development, and building in public.</text>
-  <text x="192" y="240" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="19" fill="#94a3b8">Dawood University of Engineering &amp; Technology  •  Karachi, Pakistan</text>
-  <rect x="192" y="272" width="330" height="6" rx="3" fill="url(#accent)"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-label="Syed Muhammad Hasnain Raza Taqvi - Cyber Security, Blue Team, SOC Analyst">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#020617"/><stop offset="0.55" stop-color="#04182e"/><stop offset="1" stop-color="#000000"/></linearGradient>
+<linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0891b2"/><stop offset="0.5" stop-color="#22d3ee"/><stop offset="1" stop-color="#2563eb"/></linearGradient>
+<radialGradient id="glow" cx="0.82" cy="0.25" r="0.55"><stop offset="0" stop-color="#0ea5e9" stop-opacity="0.35"/><stop offset="1" stop-color="#0ea5e9" stop-opacity="0"/></radialGradient>
+<pattern id="grid" width="42" height="42" patternUnits="userSpaceOnUse"><path d="M42 0H0V42" fill="none" stroke="#164e63" stroke-opacity="0.28" stroke-width="1"/></pattern>
+</defs>
+<rect width="1200" height="420" fill="url(#bg)"/>
+<rect width="1200" height="420" fill="url(#grid)"/>
+<rect width="1200" height="420" fill="url(#glow)"/>
+<rect x="0" y="0" width="1200" height="4" fill="url(#accent)"/>
+<rect x="0" y="416" width="1200" height="4" fill="url(#accent)"/>
+<g opacity="0.9">
+<rect x="70" y="86" width="4" height="248" fill="url(#accent)"/>
+<circle cx="1055" cy="105" r="72" fill="none" stroke="#155e75" stroke-width="1.5"/>
+<circle cx="1055" cy="105" r="48" fill="none" stroke="#0891b2" stroke-opacity="0.7" stroke-width="1.5"/>
+<path d="M1055 62 L1092 78 V112 C1092 136 1076 152 1055 162 C1034 152 1018 136 1018 112 V78 Z" fill="none" stroke="#22d3ee" stroke-width="3" stroke-linejoin="round"/>
+<path d="M1038 112 L1050 124 L1074 98" fill="none" stroke="#67e8f9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="1055" cy="105" r="4" fill="#22d3ee"><animate attributeName="opacity" values="1;0.25;1" dur="2.4s" repeatCount="indefinite"/></circle>
+</g>
+<text x="105" y="122" font-family="Consolas, Menlo, monospace" font-size="19" letter-spacing="4" fill="#67e8f9">&gt; BLUE TEAM // SOC // DEFENSIVE SECURITY</text>
+<text x="103" y="190" font-family="Arial, Helvetica, sans-serif" font-size="54" font-weight="800" letter-spacing="1" fill="#f8fafc">SYED MUHAMMAD</text>
+<text x="103" y="252" font-family="Arial, Helvetica, sans-serif" font-size="54" font-weight="800" letter-spacing="1" fill="#f8fafc">HASNAIN RAZA TAQVI</text>
+<rect x="105" y="276" width="520" height="2" fill="url(#accent)"/>
+<text x="105" y="318" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="700" letter-spacing="5" fill="#22d3ee">CYBER SECURITY | BLUE TEAM | SOC ANALYST</text>
+<text x="105" y="356" font-family="Consolas, Menlo, monospace" font-size="18" fill="#94a3b8">BS Cyber Security · Dawood University of Engineering &amp; Technology · Karachi</text>
+<rect x="0" y="0" width="90" height="420" fill="#22d3ee" opacity="0.05"><animate attributeName="x" values="-90;1200" dur="7s" repeatCount="indefinite"/></rect>
 </svg>
